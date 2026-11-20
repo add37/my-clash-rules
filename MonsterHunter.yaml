@@ -3,16 +3,26 @@ payload:
   - DOMAIN,publicgrnapac1.worldsvr.mho.garena.com
   - DOMAIN-SUFFIX,worldsvr.mho.garena.com
 
-  # 2. 腾讯/天美消息 Broker 与 WebSocket 通信
+  # 2. 腾讯/天美/Level Infinite 国际服通信与遥测
   - DOMAIN-SUFFIX,vasdgame.com
   - DOMAIN-KEYWORD,vasdgame
+  - DOMAIN-SUFFIX,deltaverse-intl.com
+  - DOMAIN-SUFFIX,insea.io
+  - DOMAIN-SUFFIX,listdl.com
 
-  # 3. Garena 运营服务、账户调度与资源 CDN 通道
+  # 3. 新加坡 GCloud 联机语音与房间服务 (防被 china_domain 误判直连)
+  - DOMAIN,sg.voice.gcloudcs.com
+  - DOMAIN-SUFFIX,gcloudcs.com
+
+  # 4. Garena 运营服务、账户调度与资源 CDN 通道
   - DOMAIN-SUFFIX,garena.com
   - DOMAIN-SUFFIX,garenanow.com
   - DOMAIN-SUFFIX,mho.garena.com
   - DOMAIN-SUFFIX,mhinf.cn
 
-  # 4. 关键标识泛解析匹配
+  # 5. 关键标识泛解析匹配
   - DOMAIN-KEYWORD,worldsvr
   - DOMAIN-KEYWORD,"-mho-"
+
+  # 6. 海外腾讯云游戏业务 IP 段兜底 (覆盖 43.134.153.18 等无 SNI 连接)
+  - IP-CIDR,43.134.0.0/16,no-resolve

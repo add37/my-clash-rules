@@ -1,28 +1,37 @@
 payload:
-  # 1. 核心世界大厅与长连接服
+  # 1. 核心世界服 / 长连接大厅
   - DOMAIN,publicgrnapac1.worldsvr.mho.garena.com
   - DOMAIN-SUFFIX,worldsvr.mho.garena.com
+  - DOMAIN-SUFFIX,mho.garena.com
+  - DOMAIN-KEYWORD,worldsvr
+  - DOMAIN-KEYWORD,"-mho-"
 
-  # 2. 腾讯/天美/Level Infinite 国际服通信与遥测
+  # 2. Garena 账号、运营、热更、资源
+  - DOMAIN-SUFFIX,garena.com
+  - DOMAIN-SUFFIX,garenanow.com
+  - DOMAIN-SUFFIX,mhinf.cn
+  - DOMAIN-SUFFIX,garena.tw
+  - DOMAIN-SUFFIX,garena.sg
+  - DOMAIN-SUFFIX,seagm.com
+
+  # 3. 腾讯 / Level Infinite 国际服、遥测、下载
   - DOMAIN-SUFFIX,vasdgame.com
   - DOMAIN-KEYWORD,vasdgame
   - DOMAIN-SUFFIX,deltaverse-intl.com
   - DOMAIN-SUFFIX,insea.io
   - DOMAIN-SUFFIX,listdl.com
 
-  # 3. 新加坡 GCloud 联机语音与房间服务 (防被 china_domain 误判直连)
+  # 4. GCloud 语音 / 房间
   - DOMAIN,sg.voice.gcloudcs.com
   - DOMAIN-SUFFIX,gcloudcs.com
+  - DOMAIN-SUFFIX,gcloudsdk.com
 
-  # 4. Garena 运营服务、账户调度与资源 CDN 通道
-  - DOMAIN-SUFFIX,garena.com
-  - DOMAIN-SUFFIX,garenanow.com
-  - DOMAIN-SUFFIX,mho.garena.com
-  - DOMAIN-SUFFIX,mhinf.cn
+  # 5. ACE 反作弊 / 国际游戏 SDK
+  - DOMAIN-SUFFIX,anticheatexpert.com
+  - DOMAIN-SUFFIX,intlgame.com
+  - DOMAIN-SUFFIX,proximabeta.com
+  - DOMAIN-SUFFIX,iegcom.com
+  - DOMAIN-SUFFIX,tdatamaster.com
 
-  # 5. 关键标识泛解析匹配
-  - DOMAIN-KEYWORD,worldsvr
-  - DOMAIN-KEYWORD,"-mho-"
-
-  # 6. 海外腾讯云游戏业务 IP 段兜底 (覆盖 43.134.153.18 等无 SNI 连接)
+  # 6. 已验证的新加坡腾讯云游戏 IP 段
   - IP-CIDR,43.134.0.0/16,no-resolve

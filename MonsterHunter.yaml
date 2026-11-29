@@ -35,3 +35,4 @@ payload:
 
   # 6. 已验证的新加坡腾讯云游戏 IP 段
   - IP-CIDR,43.134.0.0/16,no-resolve
+  - IP-CIDR,23.206.203.240/32,no-resolve
